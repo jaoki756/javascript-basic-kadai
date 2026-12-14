@@ -1,8 +1,10 @@
 'use strict';
 
 {
-    const myWeight = 68;
-    const myHeight = 1.7;
+    let myWeight = 68;
+    let myHeight = 1.7;
 
-    console.log(myWeight / (myHeight ** 2));
+    let bmi = myWeight / (myHeight ** 2);
+
+    console.log(bmi);
 }
